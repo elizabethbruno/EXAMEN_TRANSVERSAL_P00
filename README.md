@@ -22,5 +22,4 @@ de grabación y mezcla, calcular sus costos y administrar la información de los
 - **R1:** Avance secuencial de estados: Pendiente, En proceso y Finalizada.
 Las solicitudes finalizadas no podran ser editadas ni eliminadas.
 
-- **I4:** Mostrar la cantidad de solicitudes y la suma de sus valores, }
-- actualizando ambos datos despues de cada operación.
+- **I4:** Mostrar la cantidad de solicitudes y la suma de sus valores, actualizando ambos datos despues de cada operación.
