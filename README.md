@@ -1,5 +1,5 @@
 # EXAMEN_TRANSVERSAL_P00
-##Descripción del proyecto
+## Descripción del proyecto
 
 AudioNorte es un estudio de producción sonora que actualmente utiliza planilla para registrar
 sus solicitudes, lo que genera problemas en los registros, cobros y seguimiento de los servicios.
