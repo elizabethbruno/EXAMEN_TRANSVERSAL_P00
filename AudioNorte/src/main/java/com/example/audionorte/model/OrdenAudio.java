@@ -17,6 +17,7 @@ public abstract class OrdenAudio implements Resumible {
 
         for (int i = 4; i < 8; i++) {
             if(codigo.charAt(i) < '0' || codigo.charAt(i) > '9') {
+                throw new IllegalArgumentException("Codigo no válido");
 
             }
         }
