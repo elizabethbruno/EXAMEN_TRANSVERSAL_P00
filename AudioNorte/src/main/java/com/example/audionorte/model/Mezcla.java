@@ -27,7 +27,7 @@ public class Mezcla extends OrdenAudio {
     }
 
     public void setEntrega(String entrega) {
-        if (!"DIGITAL".equals(entrega)&& !"MATERIZADA".equals(entrega)) {
+        if (!"DIGITAL".equals(entrega)&& !"MASTERIZADA".equals(entrega)) {
             throw new IllegalArgumentException("Entrega no valida");
         }
         this.entrega = entrega;
