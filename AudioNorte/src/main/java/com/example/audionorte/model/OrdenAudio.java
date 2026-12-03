@@ -61,7 +61,7 @@ public abstract class OrdenAudio implements Resumible {
 
     public void setEstado(String estado) {
         if (!"PENDIENTE".equals(estado) &&
-        !"EN PROCESO".equals(estado) &&
+        !"EN_PROCESO".equals(estado) &&
         !"FINALIZADA".equals(estado)) {
             throw new IllegalArgumentException("Estado no válido");
         }
