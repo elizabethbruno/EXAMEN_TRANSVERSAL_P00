@@ -17,9 +17,9 @@
             <TableColumn fx:id="colValor" prefWidth="154.39996337890625" text="Valor" />
         </columns>
       </TableView>
-      <Button fx:id="btnRegistrar" layoutX="208.0" layoutY="457.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="123.0" text="Registrar" />
-      <Button fx:id="btnEditar" layoutX="416.0" layoutY="457.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="123.0" text="Editar" />
-      <Button fx:id="btnEliminar" layoutX="627.0" layoutY="457.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="107.0" text="Eliminar" />
+      <Button fx:id="btnRegistrar" layoutX="208.0" layoutY="457.0" mnemonicParsing="false" onAction="#registrar" prefHeight="26.0" prefWidth="123.0" text="Registrar" />
+      <Button fx:id="btnEditar" layoutX="416.0" layoutY="457.0" mnemonicParsing="false" onAction="#editar" prefHeight="26.0" prefWidth="123.0" text="Editar" />
+      <Button fx:id="btnEliminar" layoutX="627.0" layoutY="457.0" mnemonicParsing="false" onAction="#eliminar" prefHeight="26.0" prefWidth="107.0" text="Eliminar" />
       <Label fx:id="lblCantidad" layoutX="52.0" layoutY="503.0" text="Total ordenes: 0" />
       <Label fx:id="lblTotal" layoutX="735.0" layoutY="502.0" prefHeight="18.0" prefWidth="180.0" text="Valor total: $0" />
       <Label layoutX="361.0" layoutY="21.0" text="AudioNorte">
