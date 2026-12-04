@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="550.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.audionorte.controller.PrincipalController">
+   <children>
+      <Label layoutX="70.0" layoutY="149.0" text="Buscar" />
+      <TextField fx:id="txtBuscar" layoutX="137.0" layoutY="145.0" prefHeight="26.0" prefWidth="637.0" />
+      <TableView fx:id="tblOrdenes" layoutX="80.0" layoutY="189.0" prefHeight="250.0" prefWidth="712.0">
+        <columns>
+            <TableColumn fx:id="colCodigo" prefWidth="137.6000099182129" text="Código" />
+            <TableColumn fx:id="colTipo" minWidth="0.0" prefWidth="121.59999084472656" text="Tipo" />
+            <TableColumn fx:id="colArtista" prefWidth="160.0" text="Artista" />
+            <TableColumn fx:id="colEstado" prefWidth="140.0" text="Estado" />
+            <TableColumn fx:id="colValor" prefWidth="154.39996337890625" text="Valor" />
+        </columns>
+      </TableView>
+      <Button fx:id="btnRegistrar" layoutX="208.0" layoutY="457.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="123.0" text="Registrar" />
+      <Button fx:id="btnEditar" layoutX="416.0" layoutY="457.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="123.0" text="Editar" />
+      <Button fx:id="btnEliminar" layoutX="627.0" layoutY="457.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="107.0" text="Eliminar" />
+      <Label fx:id="lblCantidad" layoutX="52.0" layoutY="503.0" text="Total ordenes: 0" />
+      <Label fx:id="lblTotal" layoutX="735.0" layoutY="502.0" prefHeight="18.0" prefWidth="180.0" text="Valor total: $0" />
+      <Label layoutX="361.0" layoutY="21.0" text="AudioNorte">
+         <font>
+            <Font name="System Bold" size="32.0" />
+         </font>
+      </Label>
+      <Label layoutX="238.0" layoutY="91.0" text="Sistema de gestión de ordenes de audio">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
