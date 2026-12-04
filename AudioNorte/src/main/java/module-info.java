@@ -4,5 +4,9 @@ module com.example.audionorte {
     requires java.sql;
 
     opens com.example.audionorte to javafx.fxml;
+
+    opens com.example.audionorte.controller to javafx.fxml;
+    opens com.example.audionorte.model to javafx.base;
+
     exports com.example.audionorte;
 }
