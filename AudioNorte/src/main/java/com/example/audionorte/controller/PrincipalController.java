@@ -159,7 +159,7 @@ public class PrincipalController {
 
         if ("FINALIZADA".equals(orden.getEstado())) {
             Alert aviso = new Alert(Alert.AlertType.WARNING);
-            aviso.setContentText("No se pyede editar una orden finalizada");
+            aviso.setContentText("No se puede editar una orden finalizada");
             aviso.showAndWait();
             return;
         }
