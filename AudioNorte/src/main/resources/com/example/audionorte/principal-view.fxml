@@ -1,35 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
-<?import javafx.scene.text.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="550.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.audionorte.controller.PrincipalController">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="1000.0" stylesheets="@estilos.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.audionorte.controller.PrincipalController">
    <children>
-      <Label layoutX="70.0" layoutY="149.0" text="Buscar" />
-      <TextField fx:id="txtBuscar" layoutX="137.0" layoutY="145.0" prefHeight="26.0" prefWidth="637.0" />
-      <TableView fx:id="tblOrdenes" layoutX="80.0" layoutY="189.0" prefHeight="250.0" prefWidth="712.0">
+      <Label layoutX="22.0" layoutY="195.0" prefHeight="30.0" prefWidth="70.0" text="Buscar" textFill="#334155">
+         <font>
+            <Font name="Segoe UI Bold" size="14.0" />
+         </font></Label>
+      <TextField fx:id="txtBuscar" layoutX="70.0" layoutY="194.0" prefHeight="30.0" prefWidth="860.0" promptText="Buscar por codigo o artista">
+         <font>
+            <Font name="Segoe UI" size="13.0" />
+         </font></TextField>
+      <TableView fx:id="tblOrdenes" layoutX="11.0" layoutY="252.0" prefHeight="310.0" prefWidth="940.0">
         <columns>
-            <TableColumn fx:id="colCodigo" prefWidth="137.6000099182129" text="Código" />
-            <TableColumn fx:id="colTipo" minWidth="0.0" prefWidth="121.59999084472656" text="Tipo" />
-            <TableColumn fx:id="colArtista" prefWidth="160.0" text="Artista" />
-            <TableColumn fx:id="colEstado" prefWidth="140.0" text="Estado" />
-            <TableColumn fx:id="colValor" prefWidth="154.39996337890625" text="Valor" />
+            <TableColumn fx:id="colCodigo" prefWidth="140.0" text="Código" />
+            <TableColumn fx:id="colTipo" minWidth="0.0" prefWidth="130.0" text="Tipo" />
+            <TableColumn fx:id="colArtista" prefWidth="280.0" text="Artista" />
+            <TableColumn fx:id="colEstado" prefWidth="190.0" text="Estado" />
+            <TableColumn fx:id="colValor" prefWidth="198.0" text="Valor" />
         </columns>
       </TableView>
-      <Button fx:id="btnRegistrar" layoutX="208.0" layoutY="457.0" mnemonicParsing="false" onAction="#registrar" prefHeight="26.0" prefWidth="123.0" text="Registrar" />
-      <Button fx:id="btnEditar" layoutX="416.0" layoutY="457.0" mnemonicParsing="false" onAction="#editar" prefHeight="26.0" prefWidth="123.0" text="Editar" />
-      <Button fx:id="btnEliminar" layoutX="627.0" layoutY="457.0" mnemonicParsing="false" onAction="#eliminar" prefHeight="26.0" prefWidth="107.0" text="Eliminar" />
-      <Label fx:id="lblCantidad" layoutX="52.0" layoutY="503.0" text="Total ordenes: 0" />
-      <Label fx:id="lblTotal" layoutX="735.0" layoutY="502.0" prefHeight="18.0" prefWidth="180.0" text="Valor total: $0" />
-      <Label layoutX="361.0" layoutY="21.0" text="AudioNorte">
+      <Button fx:id="btnRegistrar" alignment="CENTER" layoutX="14.0" layoutY="580.0" mnemonicParsing="false" onAction="#registrar" prefHeight="40.0" prefWidth="290.0" text="Registrar">
+         <font>
+            <Font name="Segoe UI Bold" size="13.0" />
+         </font></Button>
+      <Button fx:id="btnEditar" alignment="CENTER" layoutX="336.0" layoutY="580.0" mnemonicParsing="false" onAction="#editar" prefHeight="40.0" prefWidth="290.0" text="Editar">
+         <font>
+            <Font name="Segoe UI Bold" size="13.0" />
+         </font></Button>
+      <Button fx:id="btnEliminar" alignment="CENTER" layoutX="656.0" layoutY="580.0" mnemonicParsing="false" onAction="#eliminar" prefHeight="40.0" prefWidth="290.0" text="Eliminar">
+         <font>
+            <Font name="Segoe UI Bold" size="13.0" />
+         </font></Button>
+      <Label fx:id="lblCantidad" alignment="CENTER" layoutX="22.0" layoutY="115.0" prefHeight="55.0" prefWidth="450.0" styleClass="seccion" text="Total ordenes: 0" textFill="#1e293b">
+         <font>
+            <Font name="Segoe UI Bold" size="15.0" />
+         </font></Label>
+      <Label fx:id="lblTotal" alignment="CENTER" layoutX="495.0" layoutY="115.0" prefHeight="55.0" prefWidth="450.0" styleClass="seccion" text="Valor total: $0" textFill="#1e293b">
+         <font>
+            <Font name="Segoe UI Bold" size="15.0" />
+         </font></Label>
+      <Label alignment="CENTER" layoutX="11.0" layoutY="14.0" prefHeight="47.0" prefWidth="940.0" text="AudioNorte" textAlignment="CENTER" textFill="#1e293b">
          <font>
             <Font name="System Bold" size="32.0" />
          </font>
       </Label>
-      <Label layoutX="238.0" layoutY="91.0" text="Sistema de gestión de ordenes de audio">
+      <Label alignment="CENTER" layoutX="30.0" layoutY="65.0" prefHeight="30.0" prefWidth="940.0" text="Sistema de gestión de ordenes de audio" textFill="#475569">
          <font>
-            <Font size="28.0" />
+            <Font name="Segoe UI" size="18.0" />
          </font>
       </Label>
    </children>

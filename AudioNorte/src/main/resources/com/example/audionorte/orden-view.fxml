@@ -8,67 +8,103 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="650.0" style="-fx-border-radius: 6; -fx-border-color: #cbd5e1;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.audionorte.controller.OrdenController">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="740.0" style="-fx-border-radius: 6; -fx-border-color: #cbd5e1;" stylesheets="@estilos.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.audionorte.controller.OrdenController">
    <children>
-      <Label layoutX="27.0" layoutY="59.0" text="Código:" />
-      <Label layoutX="27.0" layoutY="102.0" text="Descripción:" />
-      <Label layoutX="27.0" layoutY="134.0" text="Cantidad de sesiones:" />
-      <Label layoutX="27.0" layoutY="174.0" text="Artista:" />
-      <Label layoutX="181.0" layoutY="17.0" text="REGISTRO DE ORDEN DE AUDIO">
+      <Label layoutX="30.0" layoutY="70.0" prefHeight="30.0" prefWidth="210.0" text="Código:">
          <font>
-            <Font name="System Bold" size="19.0" />
+            <Font name="Segoe UI" size="14.0" />
+         </font></Label>
+      <Label layoutX="30.0" layoutY="108.0" prefHeight="30.0" prefWidth="210.0" text="Descripción:">
+         <font>
+            <Font name="Segoe UI" size="14.0" />
+         </font></Label>
+      <Label layoutX="30.0" layoutY="146.0" prefHeight="30.0" prefWidth="210.0" text="Cantidad de sesiones:">
+         <font>
+            <Font name="Segoe UI" size="14.0" />
+         </font></Label>
+      <Label layoutX="30.0" layoutY="184.0" prefHeight="30.0" prefWidth="210.0" text="Artista:">
+         <font>
+            <Font name="Segoe UI" size="14.0" />
+         </font></Label>
+      <Label alignment="CENTER" layoutX="30.0" layoutY="15.0" prefHeight="40.0" prefWidth="680.0" styleClass="titulo" text="REGISTRO DE ORDEN DE AUDIO" textFill="#1e293b">
+         <font>
+            <Font name="Segoe UI Bold" size="25.0" />
          </font>
       </Label>
-      <Label layoutX="27.0" layoutY="208.0" text="Tipo de orden:" />
-      <Label layoutX="27.0" layoutY="245.0" text="Estado:" />
-      <TextField fx:id="txtCodigo" layoutX="247.0" layoutY="55.0" prefWidth="380.0" />
-      <TextField fx:id="txtDescripcion" layoutX="247.0" layoutY="98.0" prefWidth="380.0" />
-      <TextField fx:id="txtSesiones" layoutX="247.0" layoutY="130.0" prefWidth="380.0" />
-      <ComboBox fx:id="cmbArtista" layoutX="247.0" layoutY="170.0" prefWidth="380.0" promptText="Seleccionar artista" />
-      <ComboBox fx:id="cmbTipo" layoutX="247.0" layoutY="204.0" prefWidth="380.0" promptText="Seleccionar tipo" />
-      <ComboBox fx:id="cmbEstado" layoutX="247.0" layoutY="241.0" prefWidth="380.0" promptText="PENDIENTE" />
-      <Button fx:id="btnGuardar" layoutX="211.0" layoutY="610.0" mnemonicParsing="false" onAction="#guardar" text="GUARDAR" />
-      <Button fx:id="btnCancelar" layoutX="362.0" layoutY="610.0" mnemonicParsing="false" onAction="#cancelar" text="CANCELAR" />
+      <Label layoutX="30.0" layoutY="222.0" prefHeight="30.0" prefWidth="210.0" text="Tipo de orden:">
+         <font>
+            <Font name="Segoe UI" size="14.0" />
+         </font></Label>
+      <Label layoutX="30.0" layoutY="260.0" prefHeight="30.0" prefWidth="210.0" text="Estado:">
+         <font>
+            <Font name="Segoe UI" size="14.0" />
+         </font></Label>
+      <TextField fx:id="txtCodigo" layoutX="189.0" layoutY="69.0" prefHeight="32.0" prefWidth="505.0" promptText="AUD-0000">
+         <font>
+            <Font name="Segoe UI" size="13.0" />
+         </font></TextField>
+      <TextField fx:id="txtDescripcion" layoutX="189.0" layoutY="107.0" prefHeight="32.0" prefWidth="505.0" promptText="Ingrese descripción">
+         <font>
+            <Font name="Segoe UI" size="13.0" />
+         </font></TextField>
+      <TextField fx:id="txtSesiones" layoutX="189.0" layoutY="145.0" prefHeight="32.0" prefWidth="505.0" promptText="Cantidad de sesiones">
+         <font>
+            <Font name="Segoe UI" size="13.0" />
+         </font></TextField>
+      <ComboBox fx:id="cmbArtista" layoutX="189.0" layoutY="184.0" prefHeight="30.0" prefWidth="505.0" promptText="Seleccionar artista" />
+      <ComboBox fx:id="cmbTipo" layoutX="189.0" layoutY="222.0" prefHeight="30.0" prefWidth="505.0" promptText="Seleccionar tipo" />
+      <ComboBox fx:id="cmbEstado" layoutX="189.0" layoutY="260.0" prefHeight="30.0" prefWidth="505.0" promptText="PENDIENTE" />
+      <Button fx:id="btnGuardar" layoutX="30.0" layoutY="640.0" mnemonicParsing="false" onAction="#guardar" prefHeight="38.0" prefWidth="330.0" text="GUARDAR">
+         <font>
+            <Font name="Segoe UI Bold" size="14.0" />
+         </font></Button>
+      <Button fx:id="btnCancelar" alignment="CENTER" layoutX="370.0" layoutY="640.0" mnemonicParsing="false" onAction="#cancelar" prefHeight="38.0" prefWidth="330.0" text="CANCELAR">
+         <font>
+            <Font name="Segoe UI Bold" size="14.0" />
+         </font></Button>
       <Label />
-      <Pane layoutX="27.0" layoutY="280.0" prefHeight="145.0" prefWidth="600.0" style="-fx-background-color: #cbd5e1; -fx-border-radius: 6;">
+      <Pane layoutX="30.0" layoutY="306.0" prefHeight="150.0" prefWidth="664.0" styleClass="seccion">
          <children>
             <Label layoutX="14.0" layoutY="10.0" text="Registro de artista nuevo">
                <font>
-                  <Font name="System Bold" size="13.0" />
+                  <Font name="Segoe UI Bold" size="16.0" />
                </font>
             </Label>
-            <Label layoutX="14.0" layoutY="42.0" text="Código artista nuevo:" />
-            <Label layoutX="14.0" layoutY="78.0" text="Nombre artista:" />
-            <Label layoutX="14.0" layoutY="114.0" text="Correo artista:" />
-            <TextField fx:id="txtCodigoArtista" layoutX="220.0" layoutY="38.0" prefHeight="28.0" prefWidth="365.0" />
-            <TextField fx:id="txtNombreArtista" layoutX="220.0" layoutY="74.0" prefHeight="28.0" prefWidth="365.0" />
-            <TextField fx:id="txtCorreoArtista" layoutX="220.0" layoutY="110.0" prefHeight="28.0" prefWidth="365.0" />
+            <Label layoutX="16.0" layoutY="38.0" prefHeight="30.0" prefWidth="195.0" text="Código artista nuevo:">
+               <font>
+                  <Font name="Segoe UI" size="12.0" />
+               </font></Label>
+            <Label layoutX="16.0" layoutY="72.0" prefHeight="30.0" prefWidth="195.0" text="Nombre artista:" />
+            <Label layoutX="16.0" layoutY="106.0" prefHeight="30.0" prefWidth="195.0" text="Correo artista:" />
+            <TextField fx:id="txtCodigoArtista" layoutX="142.0" layoutY="37.0" prefHeight="31.0" prefWidth="505.0" promptText="ENT-0000" />
+            <TextField fx:id="txtNombreArtista" layoutX="142.0" layoutY="71.0" prefHeight="31.0" prefWidth="505.0" promptText="Ingrese nombre" />
+            <TextField fx:id="txtCorreoArtista" layoutX="142.0" layoutY="105.0" prefHeight="31.0" prefWidth="505.0" />
          </children>
       </Pane>
-      <Pane layoutX="27.0" layoutY="438.0" prefHeight="155.0" prefWidth="292.0" style="-fx-background-color: #cbd5e1; -fx-border-radius: 6;">
+      <Pane layoutX="30.0" layoutY="470.0" prefHeight="155.0" prefWidth="330.0" styleClass="seccion">
          <children>
-            <Label layoutX="14.0" layoutY="10.0" text="Grabación">
+            <Label layoutX="14.0" layoutY="2.0" prefHeight="24.0" prefWidth="302.0" text="Grabación">
                <font>
-                  <Font name="System Bold" size="13.0" />
+                  <Font name="Segoe UI Bold" size="16.0" />
                </font>
             </Label>
-            <Label layoutX="14.0" layoutY="38.0" text="Pistas:" />
-            <TextField fx:id="txtPistas" layoutX="14.0" layoutY="58.0" prefHeight="28.0" prefWidth="264.0" />
-            <Label layoutX="14.0" layoutY="94.0" text="Formato:" />
-            <ComboBox fx:id="cmbFormato" layoutX="14.0" layoutY="114.0" prefHeight="28.0" prefWidth="264.0" promptText="Seleccionar" />
+            <Label layoutX="14.0" layoutY="26.0" prefHeight="18.0" prefWidth="302.0" text="Pistas:" />
+            <TextField fx:id="txtPistas" layoutX="14.0" layoutY="48.0" prefHeight="30.0" prefWidth="302.0" promptText="Cantidad de pistas" />
+            <Label layoutX="14.0" layoutY="90.0" prefHeight="18.0" prefWidth="302.0" text="Formato:" />
+            <ComboBox fx:id="cmbFormato" layoutX="14.0" layoutY="111.0" prefHeight="30.0" prefWidth="302.0" promptText="Seleccionar formato" />
          </children>
       </Pane>
-      <Pane layoutX="335.0" layoutY="438.0" prefHeight="155.0" prefWidth="292.0" style="-fx-border-color: #cbd5e1; -fx-border-radius: 6;">
+      <Pane layoutX="378.0" layoutY="471.0" prefHeight="155.0" prefWidth="318.0" styleClass="seccion">
          <children>
-            <Label layoutX="14.0" layoutY="10.0" text="Mezcla">
+            <Label layoutX="14.0" layoutY="2.0" prefHeight="24.0" prefWidth="302.0" text="Mezcla">
                <font>
-                  <Font name="System Bold" size="13.0" />
+                  <Font name="Segoe UI Bold" size="16.0" />
                </font>
             </Label>
-            <Label layoutX="14.0" layoutY="38.0" text="Género:" />
-            <Label layoutX="14.0" layoutY="94.0" text="Entrega:" />
-            <ComboBox fx:id="cmbGenero" layoutX="14.0" layoutY="58.0" prefHeight="28.0" prefWidth="264.0" />
-            <ComboBox fx:id="cmbEntrega" layoutX="14.0" layoutY="114.0" prefHeight="28.0" prefWidth="264.0" />
+            <Label layoutX="15.0" layoutY="26.0" text="Género:" />
+            <Label layoutX="14.0" layoutY="88.0" text="Entrega:" />
+            <ComboBox fx:id="cmbGenero" layoutX="8.0" layoutY="48.0" prefHeight="30.0" prefWidth="302.0" promptText="Seleccionar género" />
+            <ComboBox fx:id="cmbEntrega" layoutX="8.0" layoutY="111.0" prefHeight="30.0" prefWidth="302.0" promptText="Seleccionar entrega" />
          </children>
       </Pane>
    </children>
