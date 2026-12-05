@@ -1,0 +1,149 @@
+/*Fondo general*/
+.root {
+    -fx-background-color: #F1F5F9;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+/*Etiquetas */
+.label {
+    -fx-text-fill: #1E293B;
+}
+
+.titulo {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+}
+
+/*Campos de texto*/
+
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 6;
+}
+
+.text-field:focused {
+    -fx-border-color: #2563EB;
+}
+
+/*ComboBox*/
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.combo-box:focused {
+    -fx-border-color: #2563EB;
+}
+
+/*Campos deshabilitados */
+
+.text-field:disabled,
+.combo-box:disabled {
+    -fx-opacity: 0.6;
+    -fx-background-color: #E2E8F0;
+}
+
+/*Botones generales*/
+
+.button {
+    -fx-background-color: #1E293B;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 7 15;
+}
+
+.button:hover {
+    -fx-opacity: 0.85;
+}
+
+/*Boton Registrar */
+#btnRegistrar {
+    -fx-background-color: #2563EB;
+}
+
+/*Boton Editar*/
+#btnEditar {
+    -fx-background-color: #D97706;
+}
+
+/*Boton Eliminar*/
+#btnEliminar {
+    -fx-background-color: #DC2626;
+}
+
+/*Boton Guardar*/
+#btnGuardar {
+    -fx-background-color: #15803D;
+}
+
+/*Boton Cancelar*/
+#btnCancelar {
+    -fx-background-color: #64748B;
+}
+
+/*Tabla*/
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.table-view .column-header {
+    -fx-background-color: #1E293B;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-view .filler {
+    -fx-background-color: #1E293B;
+}
+
+/*Filas de la tabla*/
+.table-row-cell:odd {
+    -fx-background-color: #F8FAFC;
+}
+
+.table-row-cell:even {
+    -fx-background-color: white;
+}
+
+/*Fila seleccionada*/
+.table-row-cell:selected {
+    -fx-background-color: #DBEAFE;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #1E293B;
+}
+
+/*Indicadores */
+
+#lblCantidad,
+#lblTotal {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+}
+
+/*Recuadros del formulario*/
+
+.seccion {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 6;
+}
