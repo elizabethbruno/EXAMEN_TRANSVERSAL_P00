@@ -197,7 +197,7 @@ public class OrdenController {
             }
 
             if (ordenActual == null && ordenRepository.buscar(codigo) != null){
-                throw new IllegalArgumentException("El codigo de orden ya existe");
+                throw new IllegalArgumentException("El código de orden ya existe");
             }
             if (artistaNuevo){
                 artistaRepository.guardar(artista);
@@ -213,7 +213,7 @@ public class OrdenController {
             stage.close();
         } catch (NumberFormatException e) {
             Alert error = new Alert(Alert.AlertType.ERROR);
-            error.setContentText("LAs sesiones y pistas deben ser numeros enteros");
+            error.setContentText("Las sesiones y pistas deben ser números enteros");
             error.showAndWait();
         } catch (IllegalArgumentException | IllegalStateException e) {
             Alert error = new Alert(Alert.AlertType.ERROR);
